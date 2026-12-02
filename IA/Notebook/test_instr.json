@@ -1,0 +1,182 @@
+[
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: intermediario (15v) | Pos: P2 | dS1: -0.237s | dS2: -0.734s | dS3: -0.047s | VelReta: baixa (0.910x pico)",
+    "output": "Ritmo: Volta Rápida. Destaque no Setor 2 (-0.734s); pneu MEDIUM em estado intermediario."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (21v) | Pos: P12 | dS1: -0.019s | dS2: +0.052s | dS3: +0.182s | VelReta: baixa (0.904x pico)",
+    "output": "Pneu MEDIUM com 21 voltas (desgaste desgastado) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: SOFT | Desgaste: desgastado (23v) | Pos: P3 | dS1: +0.207s | dS2: +0.412s | dS3: +0.265s | VelReta: baixa (0.890x pico)",
+    "output": "Ritmo Normal (P3): melhor ganho em Setor 1 (+0.207s) e maior perda em Setor 2 (+0.412s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: intermediario (15v) | Pos: P12 | dS1: -0.031s | dS2: +0.670s | dS3: +0.167s | VelReta: baixa (0.925x pico)",
+    "output": "Ritmo: Ritmo Normal. Destaque no Setor 1 (-0.031s); pneu MEDIUM em estado intermediario."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (21v) | Pos: P7 | dS1: +0.064s | dS2: -0.059s | dS3: +0.052s | VelReta: baixa (0.890x pico)",
+    "output": "Pneu MEDIUM com 21 voltas (desgaste desgastado) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (33v) | Pos: P6 | dS1: -0.070s | dS2: -0.687s | dS3: -0.047s | VelReta: baixa (0.872x pico)",
+    "output": "Volta Rápida (P6): melhor ganho em Setor 2 (-0.687s) e maior perda em Setor 3 (-0.047s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (27v) | Pos: P2 | dS1: -0.170s | dS2: -0.665s | dS3: -0.168s | VelReta: baixa (0.910x pico)",
+    "output": "Ritmo: Volta Rápida. Destaque no Setor 2 (-0.665s); pneu MEDIUM em estado desgastado."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (27v) | Pos: P2 | dS1: +0.175s | dS2: +0.008s | dS3: +0.209s | VelReta: baixa (0.904x pico)",
+    "output": "Pneu MEDIUM com 27 voltas (desgaste desgastado) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (37v) | Pos: P2 | dS1: +0.050s | dS2: +0.478s | dS3: +0.170s | VelReta: baixa (0.922x pico)",
+    "output": "Ritmo Normal (P2): melhor ganho em Setor 1 (+0.050s) e maior perda em Setor 2 (+0.478s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (19v) | Pos: P5 | dS1: -0.348s | dS2: -1.024s | dS3: -0.145s | VelReta: baixa (0.919x pico)",
+    "output": "Ritmo: Volta Rápida. Destaque no Setor 2 (-1.024s); pneu MEDIUM em estado desgastado."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: intermediario (12v) | Pos: P4 | dS1: -0.232s | dS2: -0.484s | dS3: -0.058s | VelReta: baixa (0.916x pico)",
+    "output": "Pneu MEDIUM com 12 voltas (desgaste intermediario) e velocidade de reta baixa. Classificação de ritmo: Volta Rápida."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (27v) | Pos: P11 | dS1: -0.139s | dS2: +0.253s | dS3: -0.020s | VelReta: baixa (0.925x pico)",
+    "output": "Ritmo Normal (P11): melhor ganho em Setor 1 (-0.139s) e maior perda em Setor 2 (+0.253s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (35v) | Pos: P5 | dS1: +0.102s | dS2: +0.434s | dS3: +0.227s | VelReta: baixa (0.899x pico)",
+    "output": "Ritmo: Ritmo Normal. Destaque no Setor 1 (+0.102s); pneu MEDIUM em estado desgastado."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: SOFT | Desgaste: desgastado (16v) | Pos: P5 | dS1: +0.338s | dS2: +0.592s | dS3: +0.223s | VelReta: baixa (0.896x pico)",
+    "output": "Pneu SOFT com 16 voltas (desgaste desgastado) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (21v) | Pos: P2 | dS1: -0.099s | dS2: -0.815s | dS3: -0.081s | VelReta: baixa (0.907x pico)",
+    "output": "Volta Rápida (P2): melhor ganho em Setor 2 (-0.815s) e maior perda em Setor 3 (-0.081s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (17v) | Pos: P2 | dS1: -0.134s | dS2: -0.663s | dS3: -0.140s | VelReta: baixa (0.904x pico)",
+    "output": "Ritmo: Volta Rápida. Destaque no Setor 2 (-0.663s); pneu MEDIUM em estado desgastado."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: intermediario (6v) | Pos: P17 | dS1: -0.105s | dS2: +0.433s | dS3: -0.026s | VelReta: baixa (0.922x pico)",
+    "output": "Pneu MEDIUM com 6 voltas (desgaste intermediario) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: intermediario (10v) | Pos: P14 | dS1: -0.086s | dS2: -0.161s | dS3: +0.004s | VelReta: baixa (0.907x pico)",
+    "output": "Volta Rápida (P14): melhor ganho em Setor 2 (-0.161s) e maior perda em Setor 3 (+0.004s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: SOFT | Desgaste: desgastado (24v) | Pos: P8 | dS1: +0.072s | dS2: -0.173s | dS3: +0.167s | VelReta: baixa (0.913x pico)",
+    "output": "Ritmo: Ritmo Normal. Destaque no Setor 2 (-0.173s); pneu SOFT em estado desgastado."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (19v) | Pos: P12 | dS1: -0.204s | dS2: +0.422s | dS3: -0.185s | VelReta: alta (0.991x pico)",
+    "output": "Pneu MEDIUM com 19 voltas (desgaste desgastado) e velocidade de reta alta. Classificação de ritmo: Volta Rápida."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (23v) | Pos: P4 | dS1: +0.071s | dS2: +0.122s | dS3: +0.155s | VelReta: baixa (0.919x pico)",
+    "output": "Ritmo Normal (P4): melhor ganho em Setor 1 (+0.071s) e maior perda em Setor 3 (+0.155s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: intermediario (13v) | Pos: P13 | dS1: -0.212s | dS2: +0.499s | dS3: -0.229s | VelReta: media (0.973x pico)",
+    "output": "Ritmo: Ritmo Normal. Destaque no Setor 3 (-0.229s); pneu MEDIUM em estado intermediario."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: novo (2v) | Pos: P16 | dS1: -0.006s | dS2: -0.421s | dS3: -0.161s | VelReta: baixa (0.901x pico)",
+    "output": "Pneu MEDIUM com 2 voltas (desgaste novo) e velocidade de reta baixa. Classificação de ritmo: Volta Rápida."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: novo (2v) | Pos: P18 | dS1: +0.131s | dS2: -0.595s | dS3: -0.114s | VelReta: baixa (0.907x pico)",
+    "output": "Volta Rápida (P18): melhor ganho em Setor 2 (-0.595s) e maior perda em Setor 1 (+0.131s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: intermediario (14v) | Pos: P5 | dS1: -0.057s | dS2: -0.186s | dS3: -0.255s | VelReta: baixa (0.916x pico)",
+    "output": "Ritmo: Volta Rápida. Destaque no Setor 3 (-0.255s); pneu MEDIUM em estado intermediario."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (18v) | Pos: P12 | dS1: +0.126s | dS2: +0.606s | dS3: +0.112s | VelReta: baixa (0.925x pico)",
+    "output": "Pneu MEDIUM com 18 voltas (desgaste desgastado) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (27v) | Pos: P6 | dS1: +0.207s | dS2: +0.035s | dS3: +0.092s | VelReta: baixa (0.893x pico)",
+    "output": "Ritmo Normal (P6): melhor ganho em Setor 2 (+0.035s) e maior perda em Setor 1 (+0.207s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (18v) | Pos: P2 | dS1: -0.073s | dS2: -0.654s | dS3: -0.055s | VelReta: baixa (0.899x pico)",
+    "output": "Ritmo: Volta Rápida. Destaque no Setor 2 (-0.654s); pneu MEDIUM em estado desgastado."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (23v) | Pos: P6 | dS1: +0.361s | dS2: +0.288s | dS3: +0.193s | VelReta: baixa (0.893x pico)",
+    "output": "Pneu MEDIUM com 23 voltas (desgaste desgastado) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: SOFT | Desgaste: desgastado (19v) | Pos: P3 | dS1: +0.221s | dS2: +0.085s | dS3: +0.166s | VelReta: baixa (0.899x pico)",
+    "output": "Ritmo Normal (P3): melhor ganho em Setor 2 (+0.085s) e maior perda em Setor 1 (+0.221s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (19v) | Pos: P8 | dS1: +0.378s | dS2: +0.570s | dS3: +0.074s | VelReta: baixa (0.907x pico)",
+    "output": "Ritmo: Ritmo Normal. Destaque no Setor 3 (+0.074s); pneu MEDIUM em estado desgastado."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: novo (4v) | Pos: P7 | dS1: -0.156s | dS2: +1.018s | dS3: -0.111s | VelReta: baixa (0.916x pico)",
+    "output": "Pneu MEDIUM com 4 voltas (desgaste novo) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (30v) | Pos: P1 | dS1: -0.299s | dS2: -0.759s | dS3: -0.122s | VelReta: baixa (0.922x pico)",
+    "output": "Volta Rápida (P1): melhor ganho em Setor 2 (-0.759s) e maior perda em Setor 3 (-0.122s)."
+  },
+  {
+    "instruction": "Classifique o ritmo da volta e aponte o setor mais forte em relação à mediana.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (24v) | Pos: P5 | dS1: -0.270s | dS2: -0.373s | dS3: -0.181s | VelReta: baixa (0.928x pico)",
+    "output": "Ritmo: Volta Rápida. Destaque no Setor 2 (-0.373s); pneu MEDIUM em estado desgastado."
+  },
+  {
+    "instruction": "Avalie a condição do pneu e a velocidade de reta desta volta.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (18v) | Pos: P8 | dS1: -0.005s | dS2: +0.425s | dS3: -0.015s | VelReta: baixa (0.931x pico)",
+    "output": "Pneu MEDIUM com 18 voltas (desgaste desgastado) e velocidade de reta baixa. Classificação de ritmo: Ritmo Normal."
+  },
+  {
+    "instruction": "Gere um resumo técnico curto comparando os setores com a referência da corrida.",
+    "input": "Comp: MEDIUM | Desgaste: desgastado (18v) | Pos: P9 | dS1: +0.121s | dS2: +0.208s | dS3: +0.147s | VelReta: baixa (0.928x pico)",
+    "output": "Ritmo Normal (P9): melhor ganho em Setor 1 (+0.121s) e maior perda em Setor 2 (+0.208s)."
+  }
+]
