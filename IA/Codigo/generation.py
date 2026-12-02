@@ -61,3 +61,36 @@ def generate_text_advanced(model, idx, max_new_tokens, context_size, temperature
         idx = torch.cat((idx, idx_next), dim=1)
         
     return idx
+
+
+def classify_text(
+    text,
+    model,
+    tokenizer,
+    device,
+    max_length=None,
+    pad_token_id=50256,
+    label_map=None,
+):
+  """Classifica um texto usando o último token da sequência."""
+  if label_map is None:
+    label_map = {0: "not spam", 1: "spam"}
+
+  model.eval()
+  input_ids = tokenizer.encode(text)
+  supported_context_length = model.pos_emb.weight.shape[1]
+
+  if max_length is not None:
+    limit = min(max_length, supported_context_length)
+    input_ids = input_ids[:limit]
+    input_ids += [pad_token_id] * (max_length - len(input_ids))
+  else:
+    input_ids = input_ids[:supported_context_length]
+
+  input_tensor = torch.tensor(input_ids, device=device).unsqueeze(0)
+
+  with torch.no_grad():
+    logits = model(input_tensor)[:, -1, :]
+    predicted_label = torch.argmax(logits, dim=-1).item()
+
+  return label_map.get(predicted_label, predicted_label)
